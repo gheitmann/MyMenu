@@ -31,15 +31,3 @@ msbuild MyMenu/MyMenu.csproj /t:Rebuild /p:Configuration=Release /p:Platform=Any
 * package validated structurally and installed headless via MpeCore
 
 Origin and licence: see `NOTICE.md`.
-
-<!-- final-verification-screenshots -->
-## Screenshots
-
-Curated screenshots from the MediaPortal 1.39 end-to-end verification (MyMenu, x64, seeded test data):
-
-| Skin | View | Screenshot |
-| --- | --- | --- |
-| Apollo | Main window | ![MyMenu – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
-| Apollo | Interaction state | ![MyMenu – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
-| Ares | Main window | ![MyMenu – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
-| Ares | Interaction state | ![MyMenu – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
