@@ -39,7 +39,7 @@ Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification
 
 | Skin | View | Screenshot |
 | --- | --- | --- |
-| Apollo | Interaction state | ![MyMenu - Apollo - Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
-| Apollo | Main window | ![MyMenu - Apollo - Main window](docs/screenshots/x64-Apollo-main-01.png) |
-| Ares | Interaction state | ![MyMenu - Ares - Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
-| Ares | Main window | ![MyMenu - Ares - Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Apollo | After command (ENTER) | ![MyMenu - Apollo - After command (ENTER)](docs/screenshots/x64-Apollo-interact-02.png) |
+| Apollo | MyMenu overlay menu | ![MyMenu - Apollo - MyMenu overlay menu](docs/screenshots/x64-Apollo-main-01.png) |
+| Ares | After command (ENTER) | ![MyMenu - Ares - After command (ENTER)](docs/screenshots/x64-Ares-interact-02.png) |
+| Ares | MyMenu overlay menu | ![MyMenu - Ares - MyMenu overlay menu](docs/screenshots/x64-Ares-main-01.png) |
