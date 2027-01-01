@@ -1,5 +1,13 @@
 # MyMenu
 
+## Original project
+
+- Original repository: https://code.google.com/archive/p/mymenu-mediaportal-plugin/
+- Original author(s): Packstlaurent
+- Licence: Apache-2.0 (stated in the project metadata).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 MyMenu plugin for MediaPortal 1.39 (x86 + x64)
 
 Ported to **MediaPortal 1.39** and built for **x86 and x64**. The plugin assembly
